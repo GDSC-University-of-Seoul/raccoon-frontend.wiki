@@ -11,7 +11,7 @@ git push origin feature#1
 ```
 5. GitHub에서 Pull request를 작성합니다.
   - Pull request의 이름은 `Feature #1`과 같은 식으로 작성합니다.
-  - Reviewer는 백엔드 팀원들 모두 선택합니다.
+  - Reviewer는 프론트엔드 팀원들 모두 선택합니다.
   - 내용은 크게 **개요**, **작업사항**, **사용방법**을 작성합니다.
   - 코드 리뷰를 받습니다.
   - 수정 사항이 있다면 커밋 후 다시 푸시합니다.
